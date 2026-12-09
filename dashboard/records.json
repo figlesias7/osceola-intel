@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-07T20:19:22.947465",
+  "fetched_at": "2026-12-09T21:52:28.211210",
   "source": "Osceola County Official Records \u2013 officialrecords.osceolaclerk.org",
   "date_range": {
-    "from": "11/07/2026",
-    "to": "12/07/2026"
+    "from": "11/09/2026",
+    "to": "12/09/2026"
   },
-  "total": 8,
+  "total": 10,
   "with_address": 0,
   "records": [
     {
@@ -65,6 +65,63 @@
       "score": 75
     },
     {
+      "doc_num": "2026154369",
+      "doc_type": "LP",
+      "filed": "2026-12-07",
+      "cat": "foreclosure",
+      "cat_label": "Lis Pendens",
+      "owner": "MOTIVATED SOLUTIONS LLC",
+      "grantor": "FIRST NATIONAL BANK",
+      "grantee": "MOTIVATED SOLUTIONS LLC",
+      "lookup_name": "",
+      "amount": 0.0,
+      "legal": "SPECTRUM AT REUNION",
+      "prop_address": "",
+      "prop_city": "",
+      "prop_state": "FL",
+      "prop_zip": "",
+      "mail_address": "",
+      "mail_city": "",
+      "mail_state": "FL",
+      "mail_zip": "",
+      "clerk_url": "https://officialrecords.osceolaclerk.org/browserview/?InstrumentNumber=2026154369",
+      "flags": [
+        "Lis pendens",
+        "Pre-foreclosure",
+        "LLC / corp owner",
+        "New this week"
+      ],
+      "score": 75
+    },
+    {
+      "doc_num": "2026155256",
+      "doc_type": "LP",
+      "filed": "2026-12-09",
+      "cat": "foreclosure",
+      "cat_label": "Lis Pendens",
+      "owner": "FIRST PARTY",
+      "grantor": "FIRST PARTY",
+      "grantee": "",
+      "lookup_name": "",
+      "amount": 0.0,
+      "legal": "",
+      "prop_address": "",
+      "prop_city": "",
+      "prop_state": "FL",
+      "prop_zip": "",
+      "mail_address": "",
+      "mail_city": "",
+      "mail_state": "FL",
+      "mail_zip": "",
+      "clerk_url": "https://officialrecords.osceolaclerk.org/browserview/?InstrumentNumber=2026155256",
+      "flags": [
+        "Lis pendens",
+        "Pre-foreclosure",
+        "New this week"
+      ],
+      "score": 75
+    },
+    {
       "doc_num": "2026150409",
       "doc_type": "LP",
       "filed": "2026-11-30",
@@ -87,10 +144,9 @@
       "clerk_url": "https://officialrecords.osceolaclerk.org/browserview/?InstrumentNumber=2026150409",
       "flags": [
         "Lis pendens",
-        "Pre-foreclosure",
-        "New this week"
+        "Pre-foreclosure"
       ],
-      "score": 75
+      "score": 70
     },
     {
       "doc_num": "2026151394",
@@ -115,38 +171,9 @@
       "clerk_url": "https://officialrecords.osceolaclerk.org/browserview/?InstrumentNumber=2026151394",
       "flags": [
         "Lis pendens",
-        "Pre-foreclosure",
-        "New this week"
+        "Pre-foreclosure"
       ],
-      "score": 75
-    },
-    {
-      "doc_num": "2026150325",
-      "doc_type": "LP",
-      "filed": "2026-11-30",
-      "cat": "foreclosure",
-      "cat_label": "Lis Pendens",
-      "owner": "ESCOBAR JUAN RICARDO PALCIO",
-      "grantor": "UNITED STATES OF AMERICA",
-      "grantee": "ESCOBAR JUAN RICARDO PALCIO",
-      "lookup_name": "",
-      "amount": 0.0,
-      "legal": "STONEYBROOK SOUTH NORTH PARCEL - PHASE 3",
-      "prop_address": "",
-      "prop_city": "",
-      "prop_state": "FL",
-      "prop_zip": "",
-      "mail_address": "",
-      "mail_city": "",
-      "mail_state": "FL",
-      "mail_zip": "",
-      "clerk_url": "https://officialrecords.osceolaclerk.org/browserview/?InstrumentNumber=2026150325",
-      "flags": [
-        "Lis pendens",
-        "Pre-foreclosure",
-        "New this week"
-      ],
-      "score": 75
+      "score": 70
     },
     {
       "doc_num": "2026147387",
@@ -169,6 +196,33 @@
       "mail_state": "FL",
       "mail_zip": "",
       "clerk_url": "https://officialrecords.osceolaclerk.org/browserview/?InstrumentNumber=2026147387",
+      "flags": [
+        "Lis pendens",
+        "Pre-foreclosure"
+      ],
+      "score": 70
+    },
+    {
+      "doc_num": "2026150325",
+      "doc_type": "LP",
+      "filed": "2026-11-30",
+      "cat": "foreclosure",
+      "cat_label": "Lis Pendens",
+      "owner": "ESCOBAR JUAN RICARDO PALCIO",
+      "grantor": "UNITED STATES OF AMERICA",
+      "grantee": "ESCOBAR JUAN RICARDO PALCIO",
+      "lookup_name": "",
+      "amount": 0.0,
+      "legal": "STONEYBROOK SOUTH NORTH PARCEL - PHASE 3",
+      "prop_address": "",
+      "prop_city": "",
+      "prop_state": "FL",
+      "prop_zip": "",
+      "mail_address": "",
+      "mail_city": "",
+      "mail_state": "FL",
+      "mail_zip": "",
+      "clerk_url": "https://officialrecords.osceolaclerk.org/browserview/?InstrumentNumber=2026150325",
       "flags": [
         "Lis pendens",
         "Pre-foreclosure"
