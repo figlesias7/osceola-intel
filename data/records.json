@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-16T02:41:52.603011",
+  "fetched_at": "2026-12-16T17:39:29.776953",
   "source": "Osceola County Official Records \u2013 officialrecords.osceolaclerk.org",
   "date_range": {
     "from": "11/16/2026",
     "to": "12/16/2026"
   },
-  "total": 10,
+  "total": 11,
   "with_address": 0,
   "records": [
     {
@@ -57,6 +57,35 @@
       "mail_state": "FL",
       "mail_zip": "",
       "clerk_url": "https://officialrecords.osceolaclerk.org/browserview/?InstrumentNumber=2026157274",
+      "flags": [
+        "Lis pendens",
+        "Pre-foreclosure",
+        "LLC / corp owner",
+        "New this week"
+      ],
+      "score": 75
+    },
+    {
+      "doc_num": "2026158312",
+      "doc_type": "LP",
+      "filed": "2026-12-16",
+      "cat": "foreclosure",
+      "cat_label": "Lis Pendens",
+      "owner": "SOUTH AMERICAN HOLDINGS LLC",
+      "grantor": "IDEA ARCHITECT LLC",
+      "grantee": "SOUTH AMERICAN HOLDINGS LLC",
+      "lookup_name": "",
+      "amount": 0.0,
+      "legal": "",
+      "prop_address": "",
+      "prop_city": "",
+      "prop_state": "FL",
+      "prop_zip": "",
+      "mail_address": "",
+      "mail_city": "",
+      "mail_state": "FL",
+      "mail_zip": "",
+      "clerk_url": "https://officialrecords.osceolaclerk.org/browserview/?InstrumentNumber=2026158312",
       "flags": [
         "Lis pendens",
         "Pre-foreclosure",
